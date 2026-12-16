@@ -21,6 +21,13 @@ I am Hoang Huy, born in 2007 from Tuyen Quang, Vietnam!
   <img src="https://skillicons.dev/icons?i=js,python,java,cpp" />
 </p>
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/265b5e57-2cbb-4042-8398-bb2b18f20585" width="100%" />
+</p>
 
-https://github.com/user-attachments/assets/9a24c7b3-4519-43b3-b83a-cb516b7b890d
+
+
+
+
+
 
