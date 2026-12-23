@@ -8,7 +8,7 @@ I am Hoang Huy, born in 2007 from Tuyen Quang, Vietnam!
 
 ---
 
-- ✨ Messin' with stuff since 2020.
+- ✨ Messin' with stuff since 2025.
 - 🎓 Currently studying at Thang Long University.
 - 💻 Study computer science, computer networks, and communications.
 - 🎵 I do some vibed-code app as a side hobby!
